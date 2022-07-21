@@ -1,1 +1,3 @@
-Welcome to the joint wiki!
+____KEY____
+fn4JjILI7CyKLI/E4NEWAFEOBLqGPHC7Bk1hv3iPZxgsdRxSIhYlSBpycVBeEn69
+____KEY____
